@@ -1,0 +1,118 @@
+﻿<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="GameDeals.App"
+             xmlns:local="using:GameDeals"
+             RequestedThemeVariant="Dark">
+
+    <Application.DataTemplates>
+        <local:ViewLocator />
+    </Application.DataTemplates>
+
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="AppBg" Color="#0F1117"/>
+                    <SolidColorBrush x:Key="SidebarBg" Color="#13161D"/>
+                    <SolidColorBrush x:Key="PanelBg" Color="#171A22"/>
+                    <SolidColorBrush x:Key="CardBg" Color="#181B22"/>
+                    <SolidColorBrush x:Key="PanelHoverBg" Color="#1C202A"/>
+                    <SolidColorBrush x:Key="PanelActiveBg" Color="#1F2533"/>
+                    <SolidColorBrush x:Key="PanelPressedBg" Color="#232836"/>
+                    <SolidColorBrush x:Key="InputBg" Color="#1A1E27"/>
+                    <SolidColorBrush x:Key="InputDeepBg" Color="#0F1117"/>
+
+                    <SolidColorBrush x:Key="BorderSubtle" Color="#1E222B"/>
+                    <SolidColorBrush x:Key="BorderPanel" Color="#1F2430"/>
+                    <SolidColorBrush x:Key="BorderInput" Color="#262C38"/>
+                    <SolidColorBrush x:Key="BorderCard" Color="#222733"/>
+
+                    <SolidColorBrush x:Key="TextPrimary" Color="#F3F4F6"/>
+                    <SolidColorBrush x:Key="TextBright" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="TextSecondary" Color="#9CA3AF"/>
+                    <SolidColorBrush x:Key="TextMuted" Color="#6B7280"/>
+                    <SolidColorBrush x:Key="TextDim" Color="#4B5563"/>
+                    <SolidColorBrush x:Key="TextBody" Color="#CBD5E1"/>
+
+                    <SolidColorBrush x:Key="ModalScrim" Color="#AA0F1117"/>
+                    <SolidColorBrush x:Key="DetailsScrim" Color="#F20F1117"/>
+                    <SolidColorBrush x:Key="LightboxScrim" Color="#F20B0D12"/>
+                    <SolidColorBrush x:Key="TagBg" Color="#AA13161D"/>
+                    <SolidColorBrush x:Key="ThumbBg" Color="#11141A"/>
+                    <SolidColorBrush x:Key="CircleBtnBg" Color="#CC0F1117"/>
+                    <SolidColorBrush x:Key="SidebarInfoBg" Color="#161A22"/>
+
+                    <!-- Карточка товара -->
+                    <SolidColorBrush x:Key="CardTagBg" Color="#AA13161D"/>
+                    <SolidColorBrush x:Key="CardTagText" Color="#CBD5E1"/>
+                    <SolidColorBrush x:Key="CardPriceBg" Color="#CC0F1117"/>
+                    <SolidColorBrush x:Key="CardPriceText" Color="#22C55E"/>
+                    <SolidColorBrush x:Key="CardPriceTextHover" Color="#4ADE80"/>
+                    <SolidColorBrush x:Key="CardNormalPriceText" Color="#9CA3AF"/>
+                    <SolidColorBrush x:Key="CardDiscountBg" Color="#22C55E"/>
+                    <SolidColorBrush x:Key="CardDiscountText" Color="#052E16"/>
+                    <SolidColorBrush x:Key="CardTitleText" Color="#D1D5DB"/>
+                    <SolidColorBrush x:Key="CardTitleTextHover" Color="#FFFFFF"/>
+                    <LinearGradientBrush x:Key="CardFadeBrush" StartPoint="0%,0%" EndPoint="0%,100%">
+                        <GradientStop Color="#00000000" Offset="0"/>
+                        <GradientStop Color="#B8000000" Offset="0.55"/>
+                        <GradientStop Color="#F2000000" Offset="1"/>
+                    </LinearGradientBrush>
+                </ResourceDictionary>
+
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="AppBg" Color="#F3F4F6"/>
+                    <SolidColorBrush x:Key="SidebarBg" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="PanelBg" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="CardBg" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="PanelHoverBg" Color="#E5E7EB"/>
+                    <SolidColorBrush x:Key="PanelActiveBg" Color="#DBEAFE"/>
+                    <SolidColorBrush x:Key="PanelPressedBg" Color="#BFDBFE"/>
+                    <SolidColorBrush x:Key="InputBg" Color="#F9FAFB"/>
+                    <SolidColorBrush x:Key="InputDeepBg" Color="#F3F4F6"/>
+
+                    <SolidColorBrush x:Key="BorderSubtle" Color="#E5E7EB"/>
+                    <SolidColorBrush x:Key="BorderPanel" Color="#E5E7EB"/>
+                    <SolidColorBrush x:Key="BorderInput" Color="#D1D5DB"/>
+                    <SolidColorBrush x:Key="BorderCard" Color="#E5E7EB"/>
+
+                    <SolidColorBrush x:Key="TextPrimary" Color="#111827"/>
+                    <SolidColorBrush x:Key="TextBright" Color="#000000"/>
+                    <SolidColorBrush x:Key="TextSecondary" Color="#4B5563"/>
+                    <SolidColorBrush x:Key="TextMuted" Color="#6B7280"/>
+                    <SolidColorBrush x:Key="TextDim" Color="#9CA3AF"/>
+                    <SolidColorBrush x:Key="TextBody" Color="#374151"/>
+
+                    <SolidColorBrush x:Key="ModalScrim" Color="#88000000"/>
+                    <SolidColorBrush x:Key="DetailsScrim" Color="#CC000000"/>
+                    <SolidColorBrush x:Key="LightboxScrim" Color="#CC000000"/>
+                    <SolidColorBrush x:Key="TagBg" Color="#CC111827"/>
+                    <SolidColorBrush x:Key="ThumbBg" Color="#E5E7EB"/>
+                    <SolidColorBrush x:Key="CircleBtnBg" Color="#CC111827"/>
+                    <SolidColorBrush x:Key="SidebarInfoBg" Color="#F9FAFB"/>
+
+                    <!-- Карточка товара (светлая тема) -->
+                    <SolidColorBrush x:Key="CardTagBg" Color="#D9FFFFFF"/>
+                    <SolidColorBrush x:Key="CardTagText" Color="#111827"/>
+                    <SolidColorBrush x:Key="CardPriceBg" Color="#D9FFFFFF"/>
+                    <SolidColorBrush x:Key="CardPriceText" Color="#15803D"/>
+                    <SolidColorBrush x:Key="CardPriceTextHover" Color="#16A34A"/>
+                    <SolidColorBrush x:Key="CardNormalPriceText" Color="#6B7280"/>
+                    <SolidColorBrush x:Key="CardDiscountBg" Color="#22C55E"/>
+                    <SolidColorBrush x:Key="CardDiscountText" Color="#052E16"/>
+                    <SolidColorBrush x:Key="CardTitleText" Color="#1F2937"/>
+                    <SolidColorBrush x:Key="CardTitleTextHover" Color="#000000"/>
+                    <LinearGradientBrush x:Key="CardFadeBrush" StartPoint="0%,0%" EndPoint="0%,100%">
+                        <GradientStop Color="#00FFFFFF" Offset="0"/>
+                        <GradientStop Color="#B8FFFFFF" Offset="0.55"/>
+                        <GradientStop Color="#F2FFFFFF" Offset="1"/>
+                    </LinearGradientBrush>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme />
+    </Application.Styles>
+</Application>

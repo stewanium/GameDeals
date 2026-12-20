@@ -1,0 +1,195 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="GameDeals.Views.SplashWindow"
+        Width="620" Height="480"
+        SystemDecorations="None"
+        CanResize="False"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterScreen"
+        Background="#07090E">
+
+    <Grid x:Name="SplashRoot" ClipToBounds="True">
+        <Grid.Transitions>
+            <Transitions>
+                <DoubleTransition Property="Opacity" Duration="0:0:0.45" Easing="CubicEaseOut"/>
+            </Transitions>
+        </Grid.Transitions>
+
+        <!-- Фон -->
+        <Border>
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                    <GradientStop Color="#05070B" Offset="0"/>
+                    <GradientStop Color="#0E131D" Offset="0.5"/>
+                    <GradientStop Color="#05070B" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+
+        <!-- Туман -->
+        <Ellipse x:Name="Fog1"
+                 Width="560" Height="380"
+                 HorizontalAlignment="Center" VerticalAlignment="Center"
+                 Opacity="0">
+            <Ellipse.Transitions>
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:1.2" Easing="CubicEaseOut"/>
+                </Transitions>
+            </Ellipse.Transitions>
+            <Ellipse.Fill>
+                <RadialGradientBrush Center="50%,50%" GradientOrigin="50%,50%" RadiusX="50%" RadiusY="50%">
+                    <GradientStop Color="#40F59E0B" Offset="0"/>
+                    <GradientStop Color="#00000000" Offset="1"/>
+                </RadialGradientBrush>
+            </Ellipse.Fill>
+        </Ellipse>
+
+        <Ellipse x:Name="Fog2"
+                 Width="420" Height="300"
+                 HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                 Margin="20,0,0,20"
+                 Opacity="0">
+            <Ellipse.Transitions>
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:1.3" Easing="CubicEaseOut"/>
+                </Transitions>
+            </Ellipse.Transitions>
+            <Ellipse.Fill>
+                <RadialGradientBrush Center="50%,50%" GradientOrigin="50%,50%" RadiusX="50%" RadiusY="50%">
+                    <GradientStop Color="#335B7FA8" Offset="0"/>
+                    <GradientStop Color="#00000000" Offset="1"/>
+                </RadialGradientBrush>
+            </Ellipse.Fill>
+        </Ellipse>
+
+        <Ellipse x:Name="Fog3"
+                 Width="420" Height="300"
+                 HorizontalAlignment="Right" VerticalAlignment="Top"
+                 Margin="0,20,20,0"
+                 Opacity="0">
+            <Ellipse.Transitions>
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:1.3" Easing="CubicEaseOut"/>
+                </Transitions>
+            </Ellipse.Transitions>
+            <Ellipse.Fill>
+                <RadialGradientBrush Center="50%,50%" GradientOrigin="50%,50%" RadiusX="50%" RadiusY="50%">
+                    <GradientStop Color="#334B6B99" Offset="0"/>
+                    <GradientStop Color="#00000000" Offset="1"/>
+                </RadialGradientBrush>
+            </Ellipse.Fill>
+        </Ellipse>
+
+        <!-- Центральная композиция -->
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <Grid Width="260" Height="260" HorizontalAlignment="Center">
+                <!-- Свечение -->
+                <Border x:Name="LogoGlow"
+                        Width="260" Height="260" CornerRadius="130"
+                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                        Opacity="0">
+                    <Border.Transitions>
+                        <Transitions>
+                            <DoubleTransition Property="Opacity" Duration="0:0:1.0" Easing="CubicEaseOut"/>
+                        </Transitions>
+                    </Border.Transitions>
+                    <Border.Background>
+                        <RadialGradientBrush Center="50%,50%" GradientOrigin="50%,50%" RadiusX="50%" RadiusY="50%">
+                            <GradientStop Color="#66F59E0B" Offset="0"/>
+                            <GradientStop Color="#00F59E0B" Offset="1"/>
+                        </RadialGradientBrush>
+                    </Border.Background>
+                </Border>
+
+                <!-- Золотая эмблема -->
+                <Border x:Name="SplashLogo"
+                        Width="140" Height="140" CornerRadius="70"
+                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                        ClipToBounds="True"
+                        BorderBrush="#FFF3C4" BorderThickness="2"
+                        BoxShadow="0 0 40 0 #66F59E0B"
+                        RenderTransformOrigin="50%,50%"
+                        RenderTransform="scale(0.8) translateY(18px)"
+                        Opacity="0">
+                    <Border.Transitions>
+                        <Transitions>
+                            <DoubleTransition Property="Opacity" Duration="0:0:0.9" Easing="CubicEaseOut"/>
+                            <TransformOperationsTransition Property="RenderTransform" Duration="0:0:1.0" Easing="CubicEaseOut"/>
+                        </Transitions>
+                    </Border.Transitions>
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#FDE68A" Offset="0"/>
+                            <GradientStop Color="#F59E0B" Offset="0.55"/>
+                            <GradientStop Color="#B45309" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+
+                    <Grid>
+                        <Border Width="116" Height="116" CornerRadius="58"
+                                HorizontalAlignment="Center" VerticalAlignment="Center"
+                                BorderBrush="#88FFFFFF" BorderThickness="1"/>
+
+                        <TextBlock Text="G"
+                                   FontSize="64" FontWeight="Black"
+                                   Foreground="#2B1600"
+                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                   Margin="0,-4,0,0"/>
+
+                        <!-- Золотой блик -->
+                        <Border x:Name="SplashShine"
+                                Width="46" Height="200"
+                                HorizontalAlignment="Center" VerticalAlignment="Center"
+                                IsHitTestVisible="False"
+                                RenderTransformOrigin="50%,50%"
+                                RenderTransform="translateX(-180px) rotate(25deg)">
+                            <Border.Transitions>
+                                <Transitions>
+                                    <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.5" Easing="QuadraticEaseOut"/>
+                                </Transitions>
+                            </Border.Transitions>
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                                    <GradientStop Color="#00FFFFFF" Offset="0"/>
+                                    <GradientStop Color="#D9FFFFFF" Offset="0.5"/>
+                                    <GradientStop Color="#00FFFFFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                        </Border>
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <TextBlock x:Name="LogoTitle"
+                       Text="GameDeals"
+                       FontSize="26" FontWeight="Bold"
+                       Foreground="#F8FAFC"
+                       HorizontalAlignment="Center"
+                       Margin="0,16,0,0"
+                       Opacity="0">
+                <TextBlock.Transitions>
+                    <Transitions>
+                        <DoubleTransition Property="Opacity" Duration="0:0:0.6" Easing="CubicEaseOut"/>
+                    </Transitions>
+                </TextBlock.Transitions>
+            </TextBlock>
+
+            <TextBlock x:Name="SplashDevText"
+                       Text="developed by stewanium"
+                       FontSize="12.5"
+                       Foreground="#C7A44B"
+                       HorizontalAlignment="Center"
+                       Margin="0,10,0,0"
+                       Opacity="0"
+                       RenderTransform="translateY(8px)">
+                <TextBlock.Transitions>
+                    <Transitions>
+                        <DoubleTransition Property="Opacity" Duration="0:0:0.5" Easing="CubicEaseOut"/>
+                        <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.5" Easing="CubicEaseOut"/>
+                    </Transitions>
+                </TextBlock.Transitions>
+            </TextBlock>
+        </StackPanel>
+    </Grid>
+</Window>
